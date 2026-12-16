@@ -91,3 +91,6 @@ Minecraft et ses éléments visuels appartiennent à leurs propriétaires respec
 **BLOCKWORLD**
 
 *Un jeu. Trois dimensions. Des mondes à explorer.*
+
+## V2 — Multilingue
+Six langues : français, arabe (RTL), anglais, russe, italien et espagnol. Le choix est enregistré localement. Les 65 biomes du catalogue initial disposent de noms et descriptions traduits. Les identifiants Minecraft et liens Wiki restent inchangés. Les traductions sont éditoriales et non certifiées officielles.
